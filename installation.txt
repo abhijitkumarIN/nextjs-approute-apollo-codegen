@@ -1,0 +1,32 @@
+npm install @apollo/client @apollo/experimental-nextjs-app-support graphql
+npm install -D graphql-codegen @graphql-codegen/cli @graphql-codegen/typescript @graphql-codegen/typescript-operations @graphql-codegen/typescript-react-apollo
+
+
+
+npm install @apollo/client-integration-nextjs@latest
+
+
+
+
+npm install @apollo/client@3.10.8
+
+
+npm install --save-dev graphql-tag-loader graphql
+
+
+npm install @apollo/client graphql graphql-tag
+npm install --save-dev @graphql-tools/webpack-loader
+
+
+--- 
+npm uninstall @apollo/client @apollo/client-integration-nextjs @apollo/experimental-nextjs-app-support graphql graphql-tag graphql-tag-loader
+npm uninstall --save-dev @graphql-tools/webpack-loader @graphql-codegen/cli @graphql-codegen/typescript @graphql-codegen/typescript-operations @graphql-codegen/typescript-react-apollo
+
+-- final 
+
+
+npm install @apollo/client@3.10.8 @apollo/experimental-nextjs-app-support graphql
+
+
+-- tag 
+npm install --save-dev @graphql-codegen/cli @graphql-codegen/typescript @graphql-codegen/typescript-operations @graphql-codegen/typescript-react-apollo @graphql-tools/webpack-loader graphql-tag
